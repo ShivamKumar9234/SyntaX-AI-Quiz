@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Smart AI Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="setup-container" class="app-card">
+        <h1> Smart AI Quiz </h1>
+        <p>Set your parameters and let AI generate the test!</p>
+        
+        <label for="topic">Topic:</label>
+        <input type="text" id="topic" placeholder="e.g., Java Programming, DSA..." class="input-box">
+        
+        <label for="numQuestions">Number of Questions:</label>
+        <input type="number" id="numQuestions" value="5" min="1" max="20" class="input-box">
+        
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty" class="input-box">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <label for="timeLimit">Time Limit (in minutes):</label>
+        <input type="number" id="timeLimit" value="5" min="1" class="input-box">
+        
+        <button id="generateBtn" class="primary-btn">Generate AI Quiz </button>
+        
+        <button id="viewHistoryBtn" class="secondary-btn">View Past Records </button>
+    </div>
+
+    <div id="quiz-container" class="app-card hide">
+        <div class="timer-display">Time Left: <span id="time-left">00:00</span></div>
+        
+        <h2 id="question-text">Question will appear here</h2>
+        
+       <div id="options-container" class="options-grid"></div>
+        
+        <div id="explanation-box" class="explanation-box hide">
+            <strong> Explanation:</strong> <span id="explanation-text"></span>
+        </div>
+        
+        <button id="next-btn" class="primary-btn hide">Next Question</button>
+        
+        <div id="score-container" class="hide"></div>
+    </div>
+
+    <div id="history-container" class="app-card hide">
+        <h2 style="color: #00d2ff;">Past Quiz Records</h2>
+        
+        <div id="history-list" style="margin-bottom: 20px; max-height: 300px; overflow-y: auto;"></div>
+        
+        <button id="close-history-btn" class="secondary-btn">Close History</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
