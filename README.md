@@ -9,5 +9,5 @@ A Website made by a first year CSE undergrad at VNIT, Nagpur which is used for f
 
 # Technical Skills
 1. I used Html and CSS for frontend
-2. Also used Javascript
+2. Also used Javascript for logic
 3. API Integration by google studio
